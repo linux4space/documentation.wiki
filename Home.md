@@ -81,4 +81,11 @@ $ bitbake &lt;image-name&gt;
 
 ## Building the Linux4Space image
 
-The procedure is available in the [meta-linux4space](https://github.com/linux4space/meta-linux4space) layer documentation. 
+The procedure is available in the [meta-linux4space](https://github.com/linux4space/meta-linux4space) layer documentation.
+
+## Adding a new platform (or new software) 
+
+The previous documentation also provides information in the [development](https://github.com/linux4space/meta-linux4space#development) section.
+
+
+
