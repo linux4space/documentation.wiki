@@ -7,7 +7,7 @@ considered or only reserved for the ground segments. On the other hand, time to 
 Linux also offers a huge amount of HPC oriented high- quality software, available out-of-the-box with a great community. Keeping in mind the need to reduce development time, Linux opens the door to applications coded in other languages than C, which can avoid a waste of time by having to rewrite an application.
 
 Moreover, there is no open Embedded Linux distribution answering today’s space needs.
-The purpose is to start from the results of previous activities about a Linux distribution for space applications started at the CNES (the french space agency)  in 2020. The result was a prototype based on the Yocto Project (http://yoctoproject.org/ ), running on a Zynq Ultrascale+ board
+The purpose is to start from the results of previous activities about a Linux distribution for space applications started at the CNES (the french space agency)  in 2020. The result was a prototype based on the [Yocto Project](http://yoctoproject.org), running on a Zynq Ultrascale+ board
 
 For software reliability reasons, this distribution should now be tailored and included in a partition to ensure spatial and temporal segregation using [Xtratum New Generation (XNG)](https://fentiss.com/products/hypervisor) . Nevertheless, running Linux in native mode is also considered.
 
