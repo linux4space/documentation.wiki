@@ -44,8 +44,10 @@ Loading the source from the Yocto project repository. The branch is the name of 
 
 Loading the BSP layer for the Raspberry Pi (using the same branch name)
 
-`$ cd poky`
-`$ git clone -b <yocto-branch> git://git.yoctoproject.org/meta-raspberrypi`
+<pre>
+$ cd poky
+$ git clone -b &lt;yocto-branch&gt; git://git.yoctoproject.org/meta-raspberrypi
+</pre>
 
 Creating a build directory
 
