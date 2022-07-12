@@ -13,3 +13,9 @@ As a result, Yocto is now an industrial reference and it is used by hardware man
 Yocto's approach is very different from Buildroot. Indeed, Yocto is based on a layered architecture (layers) containing metadata and allowing to build the image of a reference distribution named Poky and to enrich this image by adding other layers (hence new recipe). 
 Only the three essential layers (i.e. meta, meta-poky and meta-yocto-bsp) are provided by the Yocto project (in yellow on the diagram below).
 
+<figure align="center">
+    <img src=pictures/yocto_layers.png width="500">
+    <figcaption><i>Yocto layers</i></figcaption>
+</figure>
+
+sss
