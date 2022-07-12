@@ -13,7 +13,7 @@ For software reliability reasons, this distribution should now be tailored and i
 
 Project activities will initially focus on the Xilinx Zynq7000 and Ultrascale+ SoC and the Raspberry Pi 3. However, the activity shall also consider that other targets (such as ARM Cortex A72, LEON,  RISC-V) will have to be supported either in the near future or in the frame of the current activity.
 
-Initially a minimal version of the distribution is available (including binaries for Zynq and Raspberry Pi 3). The Zynq version includes a SpaceWire demonstrator using a real IP provided by the CNES ([SpaceWire Light](https://opencores.org/projects/spacewire_light)). Both versions include a demonstratod based on the [SpaceWire RMAP Library](https://github.com/yuasatakayuki/SpaceWireRMAPLibrary).
+Initially a minimal version of the distribution is available (including binaries for Zynq and Raspberry Pi 3). The Zynq version includes a SpaceWire demonstrator using a real IP provided by the CNES ([SpaceWire Light](https://opencores.org/projects/spacewire_light)). Both versions include a demonstrator based on the [SpaceWire RMAP Library](https://github.com/yuasatakayuki/SpaceWireRMAPLibrary).
 
 ## Introducing Yocto
 
