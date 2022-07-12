@@ -15,4 +15,47 @@ Only the three essential layers (i.e. meta, meta-poky and meta-yocto-bsp) are pr
 
 [[https://github.com/linux4space/documentation/blob/master/pictures/yocto_layers.png]]
 
-TBC
+You can then add external layers related to hardware (BSP), to graphics systems like Qt or to business components (in blue on the diagram). As we can see in the list of listed layers, a layer is named meta-<name-of-layer> and concretely corresponds to a tree structure of subdirectories containing recipes. 
+Add to this that Yocto provides a large number of “classes” to greatly simplify the writing of recipes (for example, we can cite the autotools, cmake or module classes - for Linux modules/drivers).
+
+### Using Yocto with the Raspberry Pi
+In order to close this brief introduction to Yocto, we reproduce below the construction of a simple image intended for the Raspberry Pi 3 board.
+
+Loading the source from the Yocto project repository. The branch is the name of the Yocto release (zeus, dunfell, etc.).
+
+`$ git clone -b <yocto-branch> git://git.yoctoproject.org/poky`
+
+Loading the BSP layer for the Raspberry Pi (using the same branch name)
+
+`$ cd poky`
+`$ git clone -b <yocto-branch> git://git.yoctoproject.org/meta-raspberrypi`
+
+Creating a build directory
+
+`$ source oe-init-build-env rpi3-build`
+
+Adding the BSP layer
+
+`$ bitbake-layers add-layer ../meta-raspberrypi`
+
+Setting the target name (defined by the MACHINE variable)
+
+`$ echo "MACHINE = \"raspberrypi3\"" >> conf/local.conf`
+
+Building an image, such as the minimal one
+
+`$ bitbake core-image-minimal`
+
+Writing the image to a Micro-SD
+
+`$ sudo dd if=<path>/core-image-minimal-raspberrypi3.wic of=/dev/mmcblk0`
+
+### Using the "repo" tool
+The procedure may vary slightly depending on the hardware target used (and therefore the BSP) but the principle remains the same. Indeed, some BSPs use Google's repo tool to download layer sources. The repo tool is very efficient for managing multiple layers. It was designed by Google in order to manage the layers used in AOSP (Android Open Source Projects) which uses several hundreds of layers. 
+Similarly the oe-init-build-env script is replaced by another script, such as setup-environment. 
+$ repo init -u https://github.com/my-project/my-repo-manifest.git -b <branch-name>
+$ repo sync
+$ source setup-environment -m <machine-name>
+$ bitbake <image-name>
+
+
