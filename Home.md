@@ -58,7 +58,7 @@ Similarly the `oe-init-build-env` script is replaced by another script, such as 
 <pre>
 $ repo init -u https://github.com/my-project/my-repo-manifest.git -b &lt;branch-name&gt;
 $ repo sync
-$ source setup-environment -m <machine-name>
-$ bitbake <image-name>
+$ source setup-environment -m &lt;machine-name&gt;
+$ bitbake &lt;image-name&gt;
 </pre>
 
