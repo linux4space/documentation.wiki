@@ -51,11 +51,14 @@ Writing the image to a Micro-SD
 `$ sudo dd if=<path>/core-image-minimal-raspberrypi3.wic of=/dev/mmcblk0`
 
 ### Using the "repo" tool
-The procedure may vary slightly depending on the hardware target used (and therefore the BSP) but the principle remains the same. Indeed, some BSPs use Google's repo tool to download layer sources. The repo tool is very efficient for managing multiple layers. It was designed by Google in order to manage the layers used in AOSP (Android Open Source Projects) which uses several hundreds of layers. 
-Similarly the oe-init-build-env script is replaced by another script, such as setup-environment. 
-$ repo init -u https://github.com/my-project/my-repo-manifest.git -b <branch-name>
+
+The procedure may vary slightly depending on the hardware target used (and therefore the BSP) but the principle remains the same. Indeed, some BSPs use Google's `repo` tool to download layer sources. The `repo` tool is very efficient for managing multiple layers. It was designed by Google in order to manage the layers used in AOSP (Android Open Source Projects) which uses several hundreds of layers. 
+Similarly the `oe-init-build-env` script is replaced by another script, such as `setup-environment` . 
+
+<pre>
+$ repo init -u https://github.com/my-project/my-repo-manifest.git -b &lt;branch-name&gt;
 $ repo sync
 $ source setup-environment -m <machine-name>
 $ bitbake <image-name>
-
+</pre>
 
