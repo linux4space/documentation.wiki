@@ -14,3 +14,5 @@ Yocto's approach is very different from Buildroot. Indeed, Yocto is based on a l
 Only the three essential layers (i.e. meta, meta-poky and meta-yocto-bsp) are provided by the Yocto project (in yellow on the diagram below).
 
 [[https://github.com/linux4space/documentation/blob/master/pictures/yocto_layers.png]]
+
+TBC
