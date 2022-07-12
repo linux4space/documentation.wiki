@@ -79,3 +79,6 @@ $ source setup-environment -m &lt;machine-name&gt;
 $ bitbake &lt;image-name&gt;
 </pre>
 
+## Building the Linux4Space image
+
+The procedure is available in the [meta-linux4space](https://github.com/linux4space/meta-linux4space) layer documentation. 
