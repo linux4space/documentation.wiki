@@ -83,9 +83,22 @@ $ bitbake &lt;image-name&gt;
 
 The procedure is available in the [meta-linux4space](https://github.com/linux4space/meta-linux4space) layer documentation.
 
-## Adding a new platform (or new software) 
+## Adding a new platform (or new software)
 
-The previous documentation also provides information in the [development](https://github.com/linux4space/meta-linux4space#development) section.
+The documentation also provides information in the [development](https://github.com/linux4space/meta-linux4space#development) section.
+
+## Time and Space Partitioning in the space industry
+
+TBD (CNES)
+ 
+## Roadmap
+
+TBD
+
+## How to contribute
+
+Please contact [Simon Corbin](mailto:Simon.Corbin@cnes.fr) from the CNES.
+
 
 
 
