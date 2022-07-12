@@ -85,9 +85,9 @@ The procedure is available in the [meta-linux4space](https://github.com/linux4sp
 
 ## Adding a new platform (or new software)
 
-The documentation also provides information in the [development](https://github.com/linux4space/meta-linux4space#development) section.
+Please read the [development](https://github.com/linux4space/meta-linux4space#development) section of the documentation.
 
-## Time and Space Partitioning in the space industry
+## Time and Space Partitioning (TSP) in the space industry
 
 TBD (CNES)
  
