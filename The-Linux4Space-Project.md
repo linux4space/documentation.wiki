@@ -1,6 +1,6 @@
 ## Introducing the Linux4Space project
 
-Not so long ago, getting Linux running on a satellite was unthinkable, mainly because of limited computing power. In the context of “New Space” approaches, new high-performance payloads are emerging, centralized or possibly distributed on several nodes of a swarm or a constellation of satellites.
+Not so long ago, running Linux on a satellite was unthinkable, mainly because of limited computing power. In the context of “New Space” approaches, new high-performance payloads are emerging, centralized or possibly distributed on several nodes of a swarm or a constellation of satellites.
 
 These improvements allow to consider new processing on board, which until now were not
 considered or only reserved for the ground segments. On the other hand, time to market and costs must be more and more limited for competitiveness. In this sense, Linux offers scalability and portability, so the user applications can be used in other more powerful boards with Linux support. 
