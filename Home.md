@@ -85,13 +85,13 @@ $ bitbake &lt;image-name&gt;
 
 The procedure is available in the [meta-linux4space](https://github.com/linux4space/meta-linux4space) layer documentation.
 
+## Testing the Linux4Space image
+
+Some information about SpaceWire demonstrations are avalable in the [SpaceWire](https://github.com/linux4space/meta-linux4space#spacewire) section of the documentation.
+
 ## Adding a new platform (or new software)
 
 Please read the [development](https://github.com/linux4space/meta-linux4space#development) section of the documentation.
-
-## Testing the image
-
-Some information about SpaceWire demonstrations are avalable in the [SpaceWire](https://github.com/linux4space/meta-linux4space#spacewire) section of the documentation.
 
 ## Time and Space Partitioning (TSP) in the space industry
 
