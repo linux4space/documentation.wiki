@@ -9,7 +9,7 @@ Linux also offers a huge amount of HPC oriented high- quality software, availabl
 Moreover, there is no open Embedded Linux distribution answering today’s space needs.
 The purpose is to start from the results of previous activities about a Linux distribution for space applications started at the CNES (the french space agency)  in 2020. The result was a prototype based on the [Yocto Project](http://yoctoproject.org), running on a Zynq Ultrascale+ board.
 
-For software reliability reasons, this distribution should now be tailored and included in a partition to ensure spatial and temporal segregation using [Xtratum New Generation (XNG)](https://fentiss.com/products/hypervisor) . Nevertheless, running Linux in native mode is also considered.
+For software reliability reasons, this distribution should now be tailored and included in a partition to ensure spatial and temporal segregation using [XtratuM New Generation (XNG)](https://fentiss.com/products/hypervisor) . Nevertheless, running Linux in native mode is also considered.
 
 Project activities will initially focus on the Xilinx Zynq7000 and Ultrascale+ SoC and the Raspberry Pi 3. However, the activity shall also consider that other targets (such as ARM Cortex A72, LEON,  RISC-V) will have to be supported either in the near future or in the frame of the current activity.
 
